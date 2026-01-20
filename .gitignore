@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pdf
+output/
+debug_response.txt
+datasets/
